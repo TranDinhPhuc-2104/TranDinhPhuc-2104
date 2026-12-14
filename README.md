@@ -28,7 +28,7 @@ I enjoy automating everything from build to deploy: containerizing apps, writing
   <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,linux,ubuntu,bash,git,github,githubactions,terraform,nginx&perline=12" />
 </p>
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,mysql,js,react&perline=12" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,js&perline=12" />
 </p>
 
 ### 📊 GitHub stats
