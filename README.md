@@ -1,16 +1,39 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/banner.svg" alt="banner" width="100%"/>
+</p>
 
-<!--
-**TranDinhPhuc-2104/TranDinhPhuc-2104** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Trần Đình Phúc</h1>
+<p align="center"><b>DevOps & Cloud Enthusiast · Software Engineering Student</b></p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <a href="https://github.com/TranDinhPhuc-2104"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/tr%E1%BA%A7n-ph%C3%BAc-72026a409/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👋 About me
+
+Hi, I'm **Phúc** — a Software Engineering student at **Hoa Sen University** (HCMC) with a strong interest in **DevOps and Cloud**.
+I enjoy automating everything from build to deploy: containerizing apps, writing CI/CD pipelines, and running them on AWS and Kubernetes.
+
+- 🔭 **Currently:** Building CI/CD pipelines with Jenkins → AWS ECR/ECS, and a serverless image-processing platform on AWS
+- ☸️ **Exploring:** Kubernetes (kubeadm, Rancher) and microservices deployment
+- 🌱 **Always:** Learning something new
+- 🤝 **Open to:** Internship opportunities & collaboration
+
+### 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,linux,ubuntu,bash,git,github,githubactions,terraform,nginx&perline=12" />
+</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,mysql,js,react&perline=12" />
+</p>
+
+### 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TranDinhPhuc-2104&show_icons=true&theme=github_dark&hide_border=true"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TranDinhPhuc-2104&layout=compact&theme=github_dark&hide_border=true"/>
+</p>
