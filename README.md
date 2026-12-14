@@ -18,8 +18,6 @@
 Hi, I'm **Phúc** — a Software Engineering student at **Hoa Sen University** (HCMC) with a strong interest in **DevOps and Cloud**.
 I enjoy automating everything from build to deploy: containerizing apps, writing CI/CD pipelines, and running them on AWS and Kubernetes.
 
-- 🔭 **Currently:** Building CI/CD pipelines with Jenkins → AWS ECR/ECS, and a serverless image-processing platform on AWS
-- ☸️ **Exploring:** Kubernetes (kubeadm, Rancher) and microservices deployment
 - 🌱 **Always:** Learning something new
 - 🤝 **Open to:** Internship opportunities & collaboration
 
