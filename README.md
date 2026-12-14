@@ -28,6 +28,7 @@ I enjoy automating everything from build to deploy: containerizing apps, writing
 </p>
 <p>
   <img src="https://skillicons.dev/icons?i=java,spring,mysql,js&perline=12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="48" alt="ArgoCD" title="Argo CD" />
 </p>
 
 ### 📊 GitHub stats
