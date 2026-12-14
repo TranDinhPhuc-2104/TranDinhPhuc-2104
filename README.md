@@ -31,9 +31,4 @@ I enjoy automating everything from build to deploy: containerizing apps, writing
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="48" alt="ArgoCD" title="Argo CD" />
 </p>
 
-### 📊 GitHub stats
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TranDinhPhuc-2104&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TranDinhPhuc-2104&layout=compact&theme=github_dark&hide_border=true"/>
-</p>
